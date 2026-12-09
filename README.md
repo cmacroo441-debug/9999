@@ -1,13 +1,29 @@
+# Welcome to your Lovable project
 
-## التشغيل على جهازك
-1. ثبّت Node.js (الإصدار 20 أو أحدث).
-2. افتح المجلد في الطرفية ونفّذ: `npm install`
-3. شغّل الموقع: `npm run dev` ثم افتح العنوان الذي يظهر لك.
+This project was built with [Lovable](https://lovable.dev).
 
-## أهم الملفات
-- `src/routes/index.tsx` — الصفحة الرئيسية وأقسامها.
-- `src/components/ocean/OceanScene.tsx` — الخلفية المتحركة وحركة الحوت مع التمرير.
-- `src/components/ocean/WhaleQuiz.tsx` — الاختبار.
-- `src/lib/whale-content.ts` — كل النصوص والمعلومات والأسئلة.
-- `src/styles.css` — الألوان والحركات.
-- `public/images/` — صور الحوت والأسماك والأعشاب والمحيط.
+## Build with Lovable
+
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
+```
+
+## Built with
+
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS
